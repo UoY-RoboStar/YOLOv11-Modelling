@@ -1,0 +1,624 @@
+package yolov11
+
+type BoundingBoxType
+type ConfidenceType
+
+
+
+function linear(x:real):real {}
+function ReLU(x:real):real {}
+function Sigmoid(x:real):real {}
+
+
+anncontroller NTNU {
+	event input : vector(real, 7)
+	event output : vector(real, 3)
+	
+	connection NTNU on input to fclayers on inputANN
+	connection fclayers on outputANN to NTNU on output
+	
+	fcblock fclayers {
+		
+		activation = ReLU
+		outputfunction = Sigmoid
+		
+		layerstructure = [|4, 2|]
+		
+		weights = <[| [|0.01, 0.02, 0.03, 0.04|], [|0.05, 0.06, 0.07, 0.08|], [|0.09, 0.10, 0.11, 0.12|] |],
+				  [| [| 0.11, 0.12 |], [| 0.13, 0.14 |], [| 0.15, 0.16 |], [| 0.17, 0.18 |] |] >
+        
+        biases = <[|0.001, 0.002, 0.003, 0.004|], [| 0.01, 0.02 |]>
+        
+        
+        outputContext {
+			event outputANN : vector(real, 3)
+		}		
+	inputContext {
+				event inputANN : vector(real, 7)
+			}
+
+	}
+}
+
+//The base architecture for YOLOv11S, applicable to DTI and PAL. 
+
+anncontroller YOLOv11S {
+		//ANN Controller context
+		event image : 3DTensor(real, 3, 640, 640)
+		event boundingBoxes : 3DTensor(real,8400,1,5)
+		
+		//Connections
+		connection YOLOv11S on image to ANNBlock1 on input
+		//connection RCB1 on output to YOLOv11S on boundingBoxes
+		connection ANNBlock1 on out1 to ANNBlock2 on in1
+		connection ANNBlock1 on out2 to ANNBlock2 on in2
+		connection ANNBlock1 on out3 to ANNBlock2 on in3
+		connection ANNBlock2 on out1 to ANNBlock3 on in1
+		connection ANNBlock2 on out2 to ANNBlock3 on in2
+		connection ANNBlock2 on out3 to ANNBlock3 on in3
+		connection ANNBlock3 on out to YOLOv11S on boundingBoxes
+		//ANN Blocks (RCB1, represents blocks B1-B2 of YOLOv11)
+		
+		
+		convblock ANNBlock1 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+			//I/O Contexts
+			outputContext {
+				event out1 : 3DTensor(real, 256, 80,80)
+				event out2 : 3DTensor(real, 256, 40,40)
+				event out3 : 3DTensor(real, 512, 20, 20)
+			}
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+		inputContext {
+				event input : 3DTensor(real, 3, 640, 640)
+			}
+
+	}
+		
+		
+		convblock ANNBlock2 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+			
+						//I/O Contexts
+			outputContext {
+				event out1 : 3DTensor(real, 128, 80,80)
+				event out2 : 3DTensor(real, 256, 40,40)
+				event out3 : 3DTensor(real, 512, 20, 20)
+			}
+			inputContext {
+				event in1 : 3DTensor(real, 256, 80,80)
+					event in2 : 3DTensor(real, 256, 40,40)
+					event in3: 3DTensor(real, 512, 20, 20)
+					
+			}
+
+	}
+			
+
+		convblock ANNBlock3 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+			//I/O Contexts
+			outputContext {
+				event out : 3DTensor(real, 8400, 1, 5)
+			}
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+		inputContext {
+				event in1 : 3DTensor(real, 128, 80, 80)
+				event in2 : 3DTensor(real, 256, 40,40)
+				event in3 : 3DTensor(real, 512, 20, 20)
+					
+			}
+
+	}
+			
+			
+}
+
+
+
+anncontroller YOLO_ANNBlock1 {
+		//ANN Controller context
+		event input : 3DTensor(real, 3, 640, 640)
+		event output1 : 3DTensor(real, 256, 80,80)
+		event output2 : 3DTensor(real, 256, 40,40)
+		event output3 : 3DTensor(real, 512, 20,20)
+		
+		//Connections
+		connection YOLO_ANNBlock1 on input to Conv1 on in1
+		connection Conv1 on out1 to ANNBlock1 on in1
+		connection ANNBlock1 on out1 to Conv2 on in1
+		connection Conv2 on out1 to ANNBlock2 on in1
+		connection ANNBlock2 on out1 to YOLO_ANNBlock1 on output1
+		connection ANNBlock2 on out2 to Conv3 on in1
+		connection Conv3 on out1 to ANNBlock3 on in1
+		connection ANNBlock3 on out1 to YOLO_ANNBlock1 on output2
+		
+		connection ANNBlock3 on out2 to Conv4 on in1
+		
+		connection Conv4 on out1 to ANNBlock4 on in1
+		connection ANNBlock4 on out1 to YOLO_ANNBlock1 on output3
+		//ANN Blocks (RCB1, represents blocks B1-B2 of YOLOv11)
+		
+		
+		convblock Conv1 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+			
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+			
+			//I/O Contexts
+			outputContext {
+				event out1 : 3DTensor(real, 64, 160, 160)
+			}
+		inputContext {
+				event in1 : 3DTensor(real, 3, 640, 640)
+			}
+
+	}
+		
+		
+		convblock ANNBlock1 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+			
+						//I/O Contexts
+			outputContext {
+				event out1 : 3DTensor(real, 128, 160, 160)
+			}
+			inputContext {
+				event in1 : 3DTensor(real, 64, 160, 160)
+					
+			}
+
+	}
+			
+			convblock Conv2 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+			
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+			
+			//I/O Contexts
+			outputContext {
+				event out1 : 3DTensor(real, 128, 80, 80)
+			}
+		inputContext {
+				event in1 : 3DTensor(real, 128, 160, 160)
+			}
+
+	}
+	
+	convblock ANNBlock2 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+			
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+			
+			//I/O Contexts
+			outputContext {
+				event out1 : 3DTensor(real, 256, 80, 80)
+				event out2 : 3DTensor(real, 256, 80, 80)
+			}
+		inputContext {
+				event in1 : 3DTensor(real, 128, 80, 80)
+			}
+
+	}
+	
+	convblock Conv3 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+			
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+			
+			//I/O Contexts
+			outputContext {
+				event out1 : 3DTensor(real, 256, 40, 40)
+			}
+		inputContext {
+				event in1 : 3DTensor(real, 256, 80, 80)
+			}
+
+	}
+	
+	convblock ANNBlock3 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+			
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+			
+			//I/O Contexts
+			outputContext {
+				event out1 : 3DTensor(real, 256, 40, 40)
+				event out2 : 3DTensor(real, 256, 40, 40)
+			}
+		inputContext {
+				event in1 : 3DTensor(real, 256, 40, 40)
+			}
+
+	}
+	
+	convblock Conv4 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+			
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+			
+			//I/O Contexts
+			outputContext {
+				event out1 : 3DTensor(real, 512, 20,20)
+			}
+		inputContext {
+				event in1 : 3DTensor(real, 256, 40,40)
+			}
+
+	}
+	
+		convblock ANNBlock4 {
+
+			activation = linear
+			outputfunction = linear
+			/*
+			 * Weights shape: <(320 x 320 x 32 x 3 x 3 x 3), (160 x 160 x 64 x 32 x 3 x 3)>
+			 * Biases shape: Sequence of size 2. 
+			 */
+			file = "RCB1-Weights.csv"
+			
+			//Layer structure is expected (for a convolutional layer) to be a sequence of tuples capturing the layer structure. 
+			layerstructure = [| [| 320, 320, 32|], [| 160, 160, 64|] |]
+			
+			//Desired shapes are sequences of natural numbers
+			strides = [| 2,2|] 
+			paddings = [| 0,0 |]
+			//Desired type is a sequence of pairs, we are only considering 2D convolutions. 
+			kernelSizes = [| [|3,3|], [| 3,3 |] |] 
+			
+			
+			
+			
+			//Optional Normalisation Block
+			batch normalisation {
+				/*
+				 * Shape of each parameter (weights, biases, means, variances) is  
+				 * Shape: <(320 x 320 x 64), (320 x 320 x 32)>
+				 */
+				//Trained Parameters (both are optional)
+				weights = <>
+				file = "RCB1-BN-Weights.csv"
+				
+				//Statistical Parameters (obtained from running averages during training time) 
+				means = <>
+				variances = <>
+			}
+			
+			//I/O Contexts
+			outputContext {
+				event out1 : 3DTensor(real, 512, 20,20)
+			}
+		inputContext {
+				event in1 : 3DTensor(real, 512, 20,20)
+			}
+
+	}
+		
+			
+			
+}
+
