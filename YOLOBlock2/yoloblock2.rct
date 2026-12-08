@@ -1,15 +1,16 @@
+
 package yolov11
 
 
 anncontroller YOLO_ANNBlock2 {
 		//ANN Controller context
-		event input1 : Tensor3D(80, 80, 256)
-		event input2 : Tensor3D(40, 40, 256)
-		event input3 : Tensor3D(20, 20, 512)
+		event input1 : 3DTensor(real, 256, 80, 80)
+		event input2 : 3DTensor(real, 256, 40, 40)
+		event input3 : 3DTensor(real, 512, 20, 20)
 		
-		event output1 : Tensor3D(80,80,128)
-		event output2 : Tensor3D(40,40,256)
-		event output3 : Tensor3D(20,20,512)
+		event output1 : 3DTensor(real,128,80,80)
+		event output2 : 3DTensor(real,256,40,40)
+		event output3 : 3DTensor(real,512,20,20)
 		
 		//Connections
 		connection YOLO_ANNBlock2 on input1 to Concat3 on in1
@@ -82,10 +83,10 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(20,20,512)
+				event out1 : 3DTensor(real, 512, 20,20)
 			}
 		inputContext {
-				event in1 : Tensor3D(20,20,512)
+				event in1 : 3DTensor(real, 512, 20,20)
 			}
 
 	}
@@ -129,11 +130,11 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(20,20,512)
-				event out2 : Tensor3D(20, 20, 512)
+				event out1 : 3DTensor(real, 512, 20,20)
+				event out2 : 3DTensor(real, 512, 20, 20)
 			}
 		inputContext {
-				event in1 : Tensor3D(20,20,512)
+				event in1 : 3DTensor(real, 512, 20,20)
 			}
 
 	}
@@ -177,10 +178,10 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(40,40,512)
+				event out1 : 3DTensor(real, 512, 40,40)
 			}
 		inputContext {
-				event in1 : Tensor3D(20,20,512)
+				event in1 : 3DTensor(real, 512, 20,20)
 			}
 
 	}
@@ -224,11 +225,11 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(40,40,768)
+				event out1 : 3DTensor(real,768,40,40)
 			}
 		inputContext {
-				event in1 : Tensor3D(40,40,256)
-				event in2 : Tensor3D(40,40,512)
+				event in1 : 3DTensor(real,256,40,40)
+				event in2 : 3DTensor(real,512,40,40)
 			}
 
 	}
@@ -273,11 +274,11 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(40,40,256)
-				event out2 : Tensor3D(40,40,256)
+				event out1 : 3DTensor(real,256,40,40)
+				event out2 : 3DTensor(real,256,40,40)
 			}
 		inputContext {
-				event in1 : Tensor3D(40,40,768)
+				event in1 : 3DTensor(real,768,40,40)
 			}
 
 	}
@@ -321,10 +322,10 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(80,80,256)
+				event out1 : 3DTensor(real,256,80,80)
 			}
 		inputContext {
-				event in1 : Tensor3D(40,40,256)
+				event in1 : 3DTensor(real,256,40,40)
 			}
 
 	}
@@ -368,11 +369,11 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(80, 80, 512)
+				event out1 : 3DTensor(real,512,80, 80)
 			}
 		inputContext {
-				event in1 : Tensor3D(80, 80, 256)
-				event in2 : Tensor3D(80, 80, 256)
+				event in1 : 3DTensor(real,256,80, 80)
+				event in2 : 3DTensor(real,256,80, 80)
 			}
 
 	}
@@ -416,11 +417,11 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(80, 80, 128)
-				event out2 : Tensor3D(80, 80, 128)
+				event out1 : 3DTensor(real,128,80, 80)
+				event out2 : 3DTensor(real,128,80, 80)
 			}
 		inputContext {
-				event in1 : Tensor3D(80, 80, 512)
+				event in1 : 3DTensor(real,512,80, 80)
 			}
 
 	}
@@ -464,10 +465,10 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(40,40,128)
+				event out1 : 3DTensor(real,128,40,40)
 			}
 		inputContext {
-				event in1 : Tensor3D(80, 80, 128)
+				event in1 : 3DTensor(real,128,80, 80)
 			}
 
 	}
@@ -511,11 +512,11 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(40,40,384)
+				event out1 : 3DTensor(real,384,40,40)
 			}
 		inputContext {
-				event in1 : Tensor3D(40,40,256)
-				event in2 : Tensor3D(40,40,128)
+				event in1 : 3DTensor(real,256,40,40)
+				event in2 : 3DTensor(real,128,40,40)
 			}
 
 	}
@@ -559,11 +560,11 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(40,40,256)
-				event out2 : Tensor3D(40,40,256)
+				event out1 : 3DTensor(real,256,40,40)
+				event out2 : 3DTensor(real,256,40,40)
 			}
 		inputContext {
-				event in1 : Tensor3D(40,40,384)
+				event in1 : 3DTensor(real,384,40,40)
 			}
 
 	}
@@ -607,10 +608,10 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(20,20,256)
+				event out1 : 3DTensor(real,256,20,20)
 			}
 		inputContext {
-				event in1 : Tensor3D(40,40,256)
+				event in1 : 3DTensor(real,256,40,40)
 			}
 
 	}
@@ -654,11 +655,11 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(20,20,768)
+				event out1 : 3DTensor(real,768,20,20)
 			}
 		inputContext {
-				event in1 : Tensor3D(20,20,512)
-				event in2 : Tensor3D(20,20,256)
+				event in1 : 3DTensor(real,512,20,20)
+				event in2 : 3DTensor(real,256,20,20)
 			}
 
 	}
@@ -702,10 +703,10 @@ anncontroller YOLO_ANNBlock2 {
 			
 			//I/O Contexts
 			outputContext {
-				event out1 : Tensor3D(20,20,512)
+				event out1 : 3DTensor(real,512,20,20)
 			}
 		inputContext {
-				event in1 : Tensor3D(20,20,768)
+				event in1 : 3DTensor(real,768,20,20)
 			}
 
 	}
