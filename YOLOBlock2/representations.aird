@@ -26,6 +26,10 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']"/>
         <target xmi:type="robochart:RCPackage" href="yoloblock3.rct#/"/>
       </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_-rwcMPPdEfGnhZcRL73skA" name="package yolov11" repPath="#_-rLNYPPdEfGnhZcRL73skA" changeId="0a1f4952-2c3e-47a4-9124-895ef73fcf68">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']"/>
+        <target xmi:type="robochart:RCPackage" href="yoloblock3.rct#/"/>
+      </ownedRepresentationDescriptors>
     </ownedViews>
   </viewpoint:DAnalysis>
   <diagram:DSemanticDiagram uid="_aJdCMMPgEfGwALbwNbF9-g">
@@ -5097,6 +5101,800 @@
     </ownedDiagramElements>
     <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']"/>
     <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_Uaae8cPkEfGwALbwNbF9-g"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer"/>
+    <target xmi:type="robochart:RCPackage" href="yoloblock3.rct#/"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_-rLNYPPdEfGnhZcRL73skA">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_-sLS8PPdEfGnhZcRL73skA" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_-sLS8fPdEfGnhZcRL73skA" type="Sirius" element="_-rLNYPPdEfGnhZcRL73skA" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_-4aYIPPdEfGnhZcRL73skA" visible="false" type="2001" element="_-uzwMPPdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="_-4jiEPPdEfGnhZcRL73skA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_-4jiEfPdEfGnhZcRL73skA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-40n0PPdEfGnhZcRL73skA" type="3003" element="_-15PoPPdEfGnhZcRL73skA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_-40n0fPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-40n0vPdEfGnhZcRL73skA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_-4aYIfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="10" bold="true" underline="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-4aYIvPdEfGnhZcRL73skA" width="200" height="40"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_-4vIQPPdEfGnhZcRL73skA" visible="false" type="2003" element="_-1_WQPPdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="_-4wWYPPdEfGnhZcRL73skA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_-4wWYfPdEfGnhZcRL73skA" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_-4wWYvPdEfGnhZcRL73skA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_-4wWY_PdEfGnhZcRL73skA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_-4vIQfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="10" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-4vIQvPdEfGnhZcRL73skA" x="1" y="100"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_-4w9cPPdEfGnhZcRL73skA" visible="false" type="2003" element="_-2CZkPPdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="_-4w9c_PdEfGnhZcRL73skA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_-4xkgPPdEfGnhZcRL73skA" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_-4xkgfPdEfGnhZcRL73skA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_-4xkgvPdEfGnhZcRL73skA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_-4w9cfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-4w9cvPdEfGnhZcRL73skA" y="260"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_-4xkg_PdEfGnhZcRL73skA" visible="false" type="2003" element="_-2DAofPdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="_-4xkhvPdEfGnhZcRL73skA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_-4xkh_PdEfGnhZcRL73skA" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_-4xkiPPdEfGnhZcRL73skA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_-4xkifPdEfGnhZcRL73skA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_-4xkhPPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-4xkhfPdEfGnhZcRL73skA" y="360"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_-4xkivPdEfGnhZcRL73skA" visible="false" type="2003" element="_-2DnsfPdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="_-4yLkPPdEfGnhZcRL73skA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_-4yLkfPdEfGnhZcRL73skA" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_-4yLkvPdEfGnhZcRL73skA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_-4yLk_PdEfGnhZcRL73skA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_-4xki_PdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-4xkjPPdEfGnhZcRL73skA" y="460"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_-4yyoPPdEfGnhZcRL73skA" type="2002" element="_-2E10PPdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="_-4118PPdEfGnhZcRL73skA" type="3012" element="_-2Fc4fPdEfGnhZcRL73skA">
+            <children xmi:type="notation:Node" xmi:id="_-4118_PdEfGnhZcRL73skA" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_-4119PPdEfGnhZcRL73skA" x="31"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="__Af9IPPdEfGnhZcRL73skA" type="3005" element="_-2jW8PPdEfGnhZcRL73skA">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="__Af9IfPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__Af9IvPdEfGnhZcRL73skA"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_-4118fPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-4118vPdEfGnhZcRL73skA" x="-22" y="139" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-_sE0PPdEfGnhZcRL73skA" type="3012" element="_-2lMIPPdEfGnhZcRL73skA">
+            <children xmi:type="notation:Node" xmi:id="_-_sr4PPdEfGnhZcRL73skA" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_-_sr4fPdEfGnhZcRL73skA" x="31"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="__AgkMPPdEfGnhZcRL73skA" type="3005" element="_-2maQPPdEfGnhZcRL73skA">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="__AgkMfPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AgkMvPdEfGnhZcRL73skA"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_-_sE0fPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-_sE0vPdEfGnhZcRL73skA" x="-22" y="436" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__AGUgPPdEfGnhZcRL73skA" type="3012" element="_-2nBUPPdEfGnhZcRL73skA">
+            <children xmi:type="notation:Node" xmi:id="__AHioPPdEfGnhZcRL73skA" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="__AHiofPdEfGnhZcRL73skA" x="31"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="__AgkM_PdEfGnhZcRL73skA" type="3005" element="_-2noYPPdEfGnhZcRL73skA">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="__AgkNPPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AgkNfPdEfGnhZcRL73skA"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="__AGUgfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AGUgvPdEfGnhZcRL73skA" x="-22" y="745" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__AXaQPPdEfGnhZcRL73skA" type="3012" element="_-2oPcfPdEfGnhZcRL73skA">
+            <children xmi:type="notation:Node" xmi:id="__AYBUPPdEfGnhZcRL73skA" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="__AYBUfPdEfGnhZcRL73skA" x="-86" y="31"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="__AhLQPPdEfGnhZcRL73skA" type="3005" element="_-2pdkPPdEfGnhZcRL73skA">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="__AhLQfPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AhLQvPdEfGnhZcRL73skA"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="__AXaQfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AXaQvPdEfGnhZcRL73skA" x="1127" y="450" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-4yyo_PdEfGnhZcRL73skA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_-4zZsPPdEfGnhZcRL73skA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="__AhyUPPdEfGnhZcRL73skA" type="3008" element="_-2qEoPPdEfGnhZcRL73skA">
+              <children xmi:type="notation:Node" xmi:id="__AhyU_PdEfGnhZcRL73skA" visible="false" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="__AiZYPPdEfGnhZcRL73skA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="__AjAcPPdEfGnhZcRL73skA" type="3008" element="_-2r50PPdEfGnhZcRL73skA">
+                  <children xmi:type="notation:Node" xmi:id="__AkOl_PdEfGnhZcRL73skA" type="3012" element="_-2uWEPPdEfGnhZcRL73skA">
+                    <children xmi:type="notation:Node" xmi:id="__Ak1oPPdEfGnhZcRL73skA" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="__Ak1ofPdEfGnhZcRL73skA" x="-74" y="31"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__AyRAPPdEfGnhZcRL73skA" type="3005" element="_-3B4EPPdEfGnhZcRL73skA">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__AyRAfPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AyRAvPdEfGnhZcRL73skA"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__AkOmPPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AkOmfPdEfGnhZcRL73skA" x="-22" y="90" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__ArjUPPdEfGnhZcRL73skA" type="3012" element="_-3DGMPPdEfGnhZcRL73skA">
+                    <children xmi:type="notation:Node" xmi:id="__ArjU_PdEfGnhZcRL73skA" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="__ArjVPPdEfGnhZcRL73skA" x="-79" y="31"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__Ay4EPPdEfGnhZcRL73skA" type="3005" element="_-3E7YPPdEfGnhZcRL73skA">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__Ay4EfPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__Ay4EvPdEfGnhZcRL73skA"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__ArjUfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__ArjUvPdEfGnhZcRL73skA" x="190" y="90" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__AjAc_PdEfGnhZcRL73skA" type="5005"/>
+                  <children xmi:type="notation:Node" xmi:id="__AjAdPPdEfGnhZcRL73skA" type="7002">
+                    <styles xmi:type="notation:SortingStyle" xmi:id="__AjAdfPdEfGnhZcRL73skA"/>
+                    <styles xmi:type="notation:FilteringStyle" xmi:id="__AjAdvPdEfGnhZcRL73skA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__AjAcfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AjAcvPdEfGnhZcRL73skA" x="299" y="22"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="__AjAd_PdEfGnhZcRL73skA" type="3008" element="_-2sg4fPdEfGnhZcRL73skA">
+                  <children xmi:type="notation:Node" xmi:id="__Ay4E_PdEfGnhZcRL73skA" type="3012" element="_-3FicPPdEfGnhZcRL73skA">
+                    <children xmi:type="notation:Node" xmi:id="__AzfIPPdEfGnhZcRL73skA" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="__AzfIfPdEfGnhZcRL73skA" x="-74" y="31"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__BA6gPPdEfGnhZcRL73skA" type="3005" element="_-3GwkPPdEfGnhZcRL73skA">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__BA6gfPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BA6gvPdEfGnhZcRL73skA"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__Ay4FPPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__Ay4FfPdEfGnhZcRL73skA" x="-22" y="82" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__A6M0PPdEfGnhZcRL73skA" type="3012" element="_-3HXofPdEfGnhZcRL73skA">
+                    <children xmi:type="notation:Node" xmi:id="__A6z4PPdEfGnhZcRL73skA" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="__A6z4fPdEfGnhZcRL73skA" x="-79" y="31"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__BBhkPPdEfGnhZcRL73skA" type="3005" element="_-3H-sPPdEfGnhZcRL73skA">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__BBhkfPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BBhkvPdEfGnhZcRL73skA"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__A6M0fPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__A6M0vPdEfGnhZcRL73skA" x="190" y="82" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__AjngPPdEfGnhZcRL73skA" type="5005"/>
+                  <children xmi:type="notation:Node" xmi:id="__AjngfPdEfGnhZcRL73skA" type="7002">
+                    <styles xmi:type="notation:SortingStyle" xmi:id="__AjngvPdEfGnhZcRL73skA"/>
+                    <styles xmi:type="notation:FilteringStyle" xmi:id="__Ajng_PdEfGnhZcRL73skA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__AjAePPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AjAefPdEfGnhZcRL73skA" x="299" y="320" width="200" height="200"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="__AjnhPPdEfGnhZcRL73skA" type="3008" element="_-2tH8fPdEfGnhZcRL73skA">
+                  <children xmi:type="notation:Node" xmi:id="__BBhk_PdEfGnhZcRL73skA" type="3012" element="_-3JM0PPdEfGnhZcRL73skA">
+                    <children xmi:type="notation:Node" xmi:id="__BCIoPPdEfGnhZcRL73skA" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="__BCIofPdEfGnhZcRL73skA" x="-74" y="31"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__BOV4PPdEfGnhZcRL73skA" type="3005" element="_-3Jz4PPdEfGnhZcRL73skA">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__BOV4fPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BOV4vPdEfGnhZcRL73skA"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__BBhlPPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BBhlfPdEfGnhZcRL73skA" x="-22" y="95" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__BHoMPPdEfGnhZcRL73skA" type="3012" element="_-3Ka8fPdEfGnhZcRL73skA">
+                    <children xmi:type="notation:Node" xmi:id="__BIPQPPdEfGnhZcRL73skA" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="__BIPQfPdEfGnhZcRL73skA" x="-79" y="31"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__BO88PPdEfGnhZcRL73skA" type="3005" element="_-3LCAPPdEfGnhZcRL73skA">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__BO88fPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BO88vPdEfGnhZcRL73skA"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__BHoMfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BHoMvPdEfGnhZcRL73skA" x="190" y="90" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__Ajnh_PdEfGnhZcRL73skA" type="5005"/>
+                  <children xmi:type="notation:Node" xmi:id="__AjniPPdEfGnhZcRL73skA" type="7002">
+                    <styles xmi:type="notation:SortingStyle" xmi:id="__AjnifPdEfGnhZcRL73skA"/>
+                    <styles xmi:type="notation:FilteringStyle" xmi:id="__AjnivPdEfGnhZcRL73skA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__AjnhfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AjnhvPdEfGnhZcRL73skA" x="299" y="617"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="__AkOkPPdEfGnhZcRL73skA" type="3008" element="_-2tvAPPdEfGnhZcRL73skA">
+                  <children xmi:type="notation:Node" xmi:id="__BO88_PdEfGnhZcRL73skA" type="3012" element="_-3LpEPPdEfGnhZcRL73skA">
+                    <children xmi:type="notation:Node" xmi:id="__BO89vPdEfGnhZcRL73skA" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="__BO89_PdEfGnhZcRL73skA" x="-74" y="31"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__Bn-gPPdEfGnhZcRL73skA" type="3005" element="_-3MQIPPdEfGnhZcRL73skA">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__Bn-gfPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__Bn-gvPdEfGnhZcRL73skA"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__BO89PPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BO89fPdEfGnhZcRL73skA" x="-22" y="23" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__BVDkPPdEfGnhZcRL73skA" type="3012" element="_-3MQIvPdEfGnhZcRL73skA">
+                    <children xmi:type="notation:Node" xmi:id="__BVDk_PdEfGnhZcRL73skA" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="__BVDlPPdEfGnhZcRL73skA" x="-74" y="31"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__Bn-g_PdEfGnhZcRL73skA" type="3005" element="_-3M3MPPdEfGnhZcRL73skA">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__Bn-hPPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__Bn-hfPdEfGnhZcRL73skA"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__BVDkfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BVDkvPdEfGnhZcRL73skA" x="-22" y="83" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__BbKMPPdEfGnhZcRL73skA" type="3012" element="_-3NeQfPdEfGnhZcRL73skA">
+                    <children xmi:type="notation:Node" xmi:id="__BbKM_PdEfGnhZcRL73skA" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="__BbKNPPdEfGnhZcRL73skA" x="-74" y="31"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__BolkPPdEfGnhZcRL73skA" type="3005" element="_-3OFUPPdEfGnhZcRL73skA">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__BolkfPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BolkvPdEfGnhZcRL73skA"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__BbKMfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BbKMvPdEfGnhZcRL73skA" x="-22" y="143" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__BhQ0PPdEfGnhZcRL73skA" type="3012" element="_-3OsYfPdEfGnhZcRL73skA">
+                    <children xmi:type="notation:Node" xmi:id="__BhQ0_PdEfGnhZcRL73skA" type="5010">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="__BhQ1PPdEfGnhZcRL73skA" x="-75" y="31"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__Bolk_PdEfGnhZcRL73skA" type="3005" element="_-3PTcPPdEfGnhZcRL73skA">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__BollPPdEfGnhZcRL73skA" fontName="Ubuntu"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BollfPdEfGnhZcRL73skA"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__BhQ0fPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BhQ0vPdEfGnhZcRL73skA" x="190" y="98" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__AkOk_PdEfGnhZcRL73skA" type="5005"/>
+                  <children xmi:type="notation:Node" xmi:id="__AkOlPPdEfGnhZcRL73skA" type="7002">
+                    <styles xmi:type="notation:SortingStyle" xmi:id="__AkOlfPdEfGnhZcRL73skA"/>
+                    <styles xmi:type="notation:FilteringStyle" xmi:id="__AkOlvPdEfGnhZcRL73skA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__AkOkfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AkOkvPdEfGnhZcRL73skA" x="714" y="319"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="__AiZYfPdEfGnhZcRL73skA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="__AiZYvPdEfGnhZcRL73skA"/>
+                <styles xmi:type="notation:DrawerStyle" xmi:id="__AiZY_PdEfGnhZcRL73skA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="__AhyUfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__AhyUvPdEfGnhZcRL73skA" width="1128" height="842"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_-4zZsfPdEfGnhZcRL73skA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_-4zZsvPdEfGnhZcRL73skA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_-4yyofPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="13"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-4yyovPdEfGnhZcRL73skA" x="120" y="20"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_-sLS8vPdEfGnhZcRL73skA"/>
+        <edges xmi:type="notation:Edge" xmi:id="__B2oAPPdEfGnhZcRL73skA" type="4001" element="_-3kqoPPdEfGnhZcRL73skA" source="_-4118PPdEfGnhZcRL73skA" target="__AkOl_PdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="__B32IPPdEfGnhZcRL73skA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__B32IfPdEfGnhZcRL73skA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__B4dMPPdEfGnhZcRL73skA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__B4dMfPdEfGnhZcRL73skA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__B5EQPPdEfGnhZcRL73skA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__B5EQfPdEfGnhZcRL73skA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="__B3PEPPdEfGnhZcRL73skA" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="__B3PEfPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__B3PEvPdEfGnhZcRL73skA" points="[13, 4, -392, -2]$[390, 4, -15, -2]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CC1QPPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CC1QfPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="__CC1QvPdEfGnhZcRL73skA" type="4001" element="_-35awPPdEfGnhZcRL73skA" source="_-_sE0PPdEfGnhZcRL73skA" target="__Ay4E_PdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="__CC1RvPdEfGnhZcRL73skA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CC1R_PdEfGnhZcRL73skA" x="-156" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CDcUPPdEfGnhZcRL73skA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CDcUfPdEfGnhZcRL73skA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CDcUvPdEfGnhZcRL73skA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CDcU_PdEfGnhZcRL73skA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="__CC1Q_PdEfGnhZcRL73skA" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="__CC1RPPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__CC1RfPdEfGnhZcRL73skA" points="[13, 3, -392, 4]$[390, 3, -15, 4]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CDcVPPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CEDYPPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="__CEDYfPdEfGnhZcRL73skA" type="4001" element="_-36o4PPdEfGnhZcRL73skA" source="__AGUgPPdEfGnhZcRL73skA" target="__BBhk_PdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="__CEDZfPdEfGnhZcRL73skA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CEqcPPdEfGnhZcRL73skA" x="-156" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CEqcfPdEfGnhZcRL73skA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CEqcvPdEfGnhZcRL73skA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CEqc_PdEfGnhZcRL73skA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CEqdPPdEfGnhZcRL73skA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="__CEDYvPdEfGnhZcRL73skA" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="__CEDY_PdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__CEDZPPdEfGnhZcRL73skA" points="[13, 0, -392, 0]$[390, 0, -15, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CFRgPPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CFRgfPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="__CFRgvPdEfGnhZcRL73skA" type="4001" element="_-37P9PPdEfGnhZcRL73skA" source="__ArjUPPdEfGnhZcRL73skA" target="__BO88_PdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="__CFRhvPdEfGnhZcRL73skA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CFRh_PdEfGnhZcRL73skA" x="-121" y="90"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CF4kPPdEfGnhZcRL73skA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CF4kfPdEfGnhZcRL73skA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CF4kvPdEfGnhZcRL73skA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CF4k_PdEfGnhZcRL73skA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="__CFRg_PdEfGnhZcRL73skA" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="__CFRhPPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__CFRhfPdEfGnhZcRL73skA" points="[13, 0, -190, -230]$[104, 0, -99, -230]$[104, 230, -99, 0]$[188, 230, -15, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CGfoPPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CGfofPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="__CGfovPdEfGnhZcRL73skA" type="4001" element="_-38eEPPdEfGnhZcRL73skA" source="__A6M0PPdEfGnhZcRL73skA" target="__BVDkPPdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="__CHGsPPdEfGnhZcRL73skA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CHGsfPdEfGnhZcRL73skA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CHGsvPdEfGnhZcRL73skA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CHGs_PdEfGnhZcRL73skA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CHGtPPdEfGnhZcRL73skA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CHGtfPdEfGnhZcRL73skA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="__CGfo_PdEfGnhZcRL73skA" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="__CGfpPPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__CGfpfPdEfGnhZcRL73skA" points="[13, -1, -190, -1]$[188, -1, -15, -1]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CHtwPPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CHtwfPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="__CHtwvPdEfGnhZcRL73skA" type="4001" element="_-39FJPPdEfGnhZcRL73skA" source="__BHoMPPdEfGnhZcRL73skA" target="__BbKMPPdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="__CHtxvPdEfGnhZcRL73skA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CHtx_PdEfGnhZcRL73skA" x="100"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CHtyPPdEfGnhZcRL73skA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CHtyfPdEfGnhZcRL73skA" y="-226"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CHtyvPdEfGnhZcRL73skA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CHty_PdEfGnhZcRL73skA" x="21" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="__CHtw_PdEfGnhZcRL73skA" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="__CHtxPPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__CHtxfPdEfGnhZcRL73skA" points="[13, 0, -190, 245]$[99, 0, -104, 245]$[99, -246, -104, -1]$[188, -246, -15, -1]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CIU0PPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CIU0fPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="__CIU0vPdEfGnhZcRL73skA" type="4001" element="_-3-TQPPdEfGnhZcRL73skA" source="__BhQ0PPdEfGnhZcRL73skA" target="__AXaQPPdEfGnhZcRL73skA">
+          <children xmi:type="notation:Node" xmi:id="__CI74PPdEfGnhZcRL73skA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CI74fPdEfGnhZcRL73skA" x="11" y="-9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CI74vPdEfGnhZcRL73skA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CI74_PdEfGnhZcRL73skA" x="2" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__CI75PPdEfGnhZcRL73skA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__CI75fPdEfGnhZcRL73skA" x="-158" y="25"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="__CIU0_PdEfGnhZcRL73skA" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="__CIU1PPdEfGnhZcRL73skA" fontName="Ubuntu" fontHeight="11"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__CIU1fPdEfGnhZcRL73skA" points="[13, 1, -215, 1]$[213, 1, -15, 1]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CI75vPdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__CI75_PdEfGnhZcRL73skA" id="(0.5,0.5)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_-3_hYPPdEfGnhZcRL73skA" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_-3_hYfPdEfGnhZcRL73skA"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_-uzwMPPdEfGnhZcRL73skA" name="package yolov11" visible="false" width="20" height="4" resizeKind="NSEW">
+      <target xmi:type="robochart:RCPackage" href="yoloblock3.rct#/"/>
+      <semanticElements xmi:type="robochart:RCPackage" href="yoloblock3.rct#/"/>
+      <graphicalFilters xmi:type="diagram:HideFilter" uid="_CQcD4PPeEfGnhZcRL73skA"/>
+      <ownedStyle xmi:type="diagram:Square" uid="_-15PoPPdEfGnhZcRL73skA" labelSize="10" showIcon="false" borderSize="1" borderSizeComputationExpression="1" labelPosition="node" width="20" height="4" color="255,255,255">
+        <labelFormat>bold</labelFormat>
+        <labelFormat>underline</labelFormat>
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='PackageID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='PackageID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_-1_WQPPdEfGnhZcRL73skA" name="imports" visible="false" width="20" height="10">
+      <target xmi:type="robochart:RCPackage" href="yoloblock3.rct#/"/>
+      <semanticElements xmi:type="robochart:RCPackage" href="yoloblock3.rct#/"/>
+      <graphicalFilters xmi:type="diagram:HideFilter" uid="_CQcq8fPeEfGnhZcRL73skA"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-2AkYPPdEfGnhZcRL73skA" labelSize="10" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ImportsID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ImportsID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_-2CZkPPdEfGnhZcRL73skA" name="linear(x: real): real" visible="false">
+      <target xmi:type="robochart:Function" href="yoloblock3.rct#//@functions.0"/>
+      <semanticElements xmi:type="robochart:Function" href="yoloblock3.rct#//@functions.0"/>
+      <graphicalFilters xmi:type="diagram:HideFilter" uid="_CQcq8vPeEfGnhZcRL73skA"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-2CZkfPdEfGnhZcRL73skA" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/function.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='FunctionID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='FunctionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_-2DAofPdEfGnhZcRL73skA" name="ReLU(x: real): real" visible="false">
+      <target xmi:type="robochart:Function" href="yoloblock3.rct#//@functions.1"/>
+      <semanticElements xmi:type="robochart:Function" href="yoloblock3.rct#//@functions.1"/>
+      <graphicalFilters xmi:type="diagram:HideFilter" uid="_CQcq8PPeEfGnhZcRL73skA"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-2DAovPdEfGnhZcRL73skA" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/function.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='FunctionID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='FunctionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_-2DnsfPdEfGnhZcRL73skA" name="Sigmoid(x: real): real" visible="false">
+      <target xmi:type="robochart:Function" href="yoloblock3.rct#//@functions.2"/>
+      <semanticElements xmi:type="robochart:Function" href="yoloblock3.rct#//@functions.2"/>
+      <graphicalFilters xmi:type="diagram:HideFilter" uid="_CQcq8_PeEfGnhZcRL73skA"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-2DnsvPdEfGnhZcRL73skA" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/function.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='FunctionID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='FunctionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_-2E10PPdEfGnhZcRL73skA" name="YOLO_ANNBlock3" childrenPresentation="VerticalStack">
+      <target xmi:type="robochart:ANNController" href="yoloblock3.rct#//@controllers.0"/>
+      <semanticElements xmi:type="robochart:ANNController" href="yoloblock3.rct#//@controllers.0"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-2Fc4fPdEfGnhZcRL73skA" name="input1: 3DTensor(real,128,80,80)" outgoingEdges="_-3kqoPPdEfGnhZcRL73skA" width="3" height="3">
+        <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@events.0"/>
+        <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@events.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-2jW8PPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-2lMIPPdEfGnhZcRL73skA" name="input2: 3DTensor(real,256,40,40)" outgoingEdges="_-35awPPdEfGnhZcRL73skA" width="3" height="3">
+        <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@events.1"/>
+        <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@events.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-2maQPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-2nBUPPdEfGnhZcRL73skA" name="input3: 3DTensor(real,512,20,20)" outgoingEdges="_-36o4PPdEfGnhZcRL73skA" width="3" height="3">
+        <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@events.2"/>
+        <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@events.2"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-2noYPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-2oPcfPdEfGnhZcRL73skA" name="output1: 3DTensor(real,8400,1,5)" incomingEdges="_-3-TQPPdEfGnhZcRL73skA" width="3" height="3">
+        <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@events.3"/>
+        <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@events.3"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-2pdkPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-2E10fPdEfGnhZcRL73skA" labelSize="13" iconPath="/circus.robocalc.robochart.graphical/icons/ann-controller.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <customFeatures>labelSize</customFeatures>
+        <customFeatures>labelColor</customFeatures>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNControllerDefID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNControllerDefID']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_-2qEoPPdEfGnhZcRL73skA" name="YOLO_ANNBlock3" height="10">
+        <target xmi:type="robochart:ANNController" href="yoloblock3.rct#//@controllers.0"/>
+        <semanticElements xmi:type="robochart:ANNController" href="yoloblock3.rct#//@controllers.0"/>
+        <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_-2rSwPPdEfGnhZcRL73skA"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-2qrsPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" borderSize="1" borderSizeComputationExpression="1" hideLabelByDefault="true" foregroundColor="255,255,255">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelFormat</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNBlocksID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNBlocksID']"/>
+        <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_-2r50PPdEfGnhZcRL73skA" name="ANNBlock1" width="20" height="20" childrenPresentation="VerticalStack">
+          <target xmi:type="robochart:Conv" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.0"/>
+          <semanticElements xmi:type="robochart:Conv" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.0"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-2uWEPPdEfGnhZcRL73skA" name="in1: 3DTensor(real,128,80,80)" incomingEdges="_-3kqoPPdEfGnhZcRL73skA" width="3" height="3">
+            <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.0/@inputcontext/@events.0"/>
+            <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.0/@inputcontext/@events.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-3B4EPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <customFeatures>labelSize</customFeatures>
+              <customFeatures>labelFormat</customFeatures>
+              <customFeatures>labelColor</customFeatures>
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-3DGMPPdEfGnhZcRL73skA" name="out1: 3DTensor(real,128,80,80)" outgoingEdges="_-37P9PPdEfGnhZcRL73skA" width="3" height="3">
+            <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.0/@outputcontext/@events.0"/>
+            <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.0/@outputcontext/@events.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-3E7YPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <customFeatures>labelSize</customFeatures>
+              <customFeatures>labelFormat</customFeatures>
+              <customFeatures>labelColor</customFeatures>
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-2r50fPdEfGnhZcRL73skA" labelSize="11" iconPath="/circus.robocalc.robochart.graphical/icons/relation-diagram.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+            <customFeatures>labelSize</customFeatures>
+            <customFeatures>labelFormat</customFeatures>
+            <customFeatures>labelColor</customFeatures>
+            <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNBlockID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNBlockID']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_-2sg4fPdEfGnhZcRL73skA" name="ANNBlock2" width="20" height="20" childrenPresentation="VerticalStack">
+          <target xmi:type="robochart:Conv" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.1"/>
+          <semanticElements xmi:type="robochart:Conv" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.1"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-3FicPPdEfGnhZcRL73skA" name="in1: 3DTensor(real,256,40,40)" incomingEdges="_-35awPPdEfGnhZcRL73skA" width="3" height="3">
+            <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.1/@inputcontext/@events.0"/>
+            <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.1/@inputcontext/@events.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-3GwkPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <customFeatures>labelSize</customFeatures>
+              <customFeatures>labelFormat</customFeatures>
+              <customFeatures>labelColor</customFeatures>
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-3HXofPdEfGnhZcRL73skA" name="out1: 3DTensor(real,256,40,40)" outgoingEdges="_-38eEPPdEfGnhZcRL73skA" width="3" height="3">
+            <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.1/@outputcontext/@events.0"/>
+            <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.1/@outputcontext/@events.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-3H-sPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <customFeatures>labelSize</customFeatures>
+              <customFeatures>labelFormat</customFeatures>
+              <customFeatures>labelColor</customFeatures>
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-2sg4vPdEfGnhZcRL73skA" labelSize="11" iconPath="/circus.robocalc.robochart.graphical/icons/relation-diagram.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+            <customFeatures>labelSize</customFeatures>
+            <customFeatures>labelFormat</customFeatures>
+            <customFeatures>labelColor</customFeatures>
+            <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNBlockID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNBlockID']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_-2tH8fPdEfGnhZcRL73skA" name="ANNBlock3" width="20" height="20" childrenPresentation="VerticalStack">
+          <target xmi:type="robochart:Conv" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.2"/>
+          <semanticElements xmi:type="robochart:Conv" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.2"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-3JM0PPdEfGnhZcRL73skA" name="in1: 3DTensor(real,512,20,20)" incomingEdges="_-36o4PPdEfGnhZcRL73skA" width="3" height="3">
+            <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.2/@inputcontext/@events.0"/>
+            <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.2/@inputcontext/@events.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-3Jz4PPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <customFeatures>labelSize</customFeatures>
+              <customFeatures>labelFormat</customFeatures>
+              <customFeatures>labelColor</customFeatures>
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-3Ka8fPdEfGnhZcRL73skA" name="out1: 3DTensor(real,512,20,20)" outgoingEdges="_-39FJPPdEfGnhZcRL73skA" width="3" height="3">
+            <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.2/@outputcontext/@events.0"/>
+            <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.2/@outputcontext/@events.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-3LCAPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <customFeatures>labelSize</customFeatures>
+              <customFeatures>labelFormat</customFeatures>
+              <customFeatures>labelColor</customFeatures>
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-2tH8vPdEfGnhZcRL73skA" labelSize="11" iconPath="/circus.robocalc.robochart.graphical/icons/relation-diagram.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+            <customFeatures>labelSize</customFeatures>
+            <customFeatures>labelFormat</customFeatures>
+            <customFeatures>labelColor</customFeatures>
+            <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNBlockID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNBlockID']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_-2tvAPPdEfGnhZcRL73skA" name="ANNBlock4" width="20" height="20" childrenPresentation="VerticalStack">
+          <target xmi:type="robochart:Conv" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.3"/>
+          <semanticElements xmi:type="robochart:Conv" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.3"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-3LpEPPdEfGnhZcRL73skA" name="in1: 3DTensor(real,128,80,80)" incomingEdges="_-37P9PPdEfGnhZcRL73skA" width="3" height="3">
+            <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.3/@inputcontext/@events.0"/>
+            <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.3/@inputcontext/@events.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-3MQIPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <customFeatures>labelSize</customFeatures>
+              <customFeatures>labelFormat</customFeatures>
+              <customFeatures>labelColor</customFeatures>
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-3MQIvPdEfGnhZcRL73skA" name="in2: 3DTensor(real,256,40,40)" incomingEdges="_-38eEPPdEfGnhZcRL73skA" width="3" height="3">
+            <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.3/@inputcontext/@events.1"/>
+            <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.3/@inputcontext/@events.1"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-3M3MPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <customFeatures>labelSize</customFeatures>
+              <customFeatures>labelFormat</customFeatures>
+              <customFeatures>labelColor</customFeatures>
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-3NeQfPdEfGnhZcRL73skA" name="in3: 3DTensor(real,512,20,20)" incomingEdges="_-39FJPPdEfGnhZcRL73skA" width="3" height="3">
+            <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.3/@inputcontext/@events.2"/>
+            <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.3/@inputcontext/@events.2"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-3OFUPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <customFeatures>labelSize</customFeatures>
+              <customFeatures>labelFormat</customFeatures>
+              <customFeatures>labelColor</customFeatures>
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-3OsYfPdEfGnhZcRL73skA" name="out1: 3DTensor(real,8400,1,5)" outgoingEdges="_-3-TQPPdEfGnhZcRL73skA" width="3" height="3">
+            <target xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.3/@outputcontext/@events.0"/>
+            <semanticElements xmi:type="robochart:Event" href="yoloblock3.rct#//@controllers.0/@ANNBlocks.3/@outputcontext/@events.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-3PTcPPdEfGnhZcRL73skA" labelSize="11" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <customFeatures>labelSize</customFeatures>
+              <customFeatures>labelFormat</customFeatures>
+              <customFeatures>labelColor</customFeatures>
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.2/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-2tvAfPdEfGnhZcRL73skA" labelSize="11" iconPath="/circus.robocalc.robochart.graphical/icons/relation-diagram.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+            <customFeatures>labelSize</customFeatures>
+            <customFeatures>labelFormat</customFeatures>
+            <customFeatures>labelColor</customFeatures>
+            <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNBlockID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ANNBlockID']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_-3kqoPPdEfGnhZcRL73skA" sourceNode="_-2Fc4fPdEfGnhZcRL73skA" targetNode="_-2uWEPPdEfGnhZcRL73skA">
+      <target xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.0"/>
+      <semanticElements xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-34MoPPdEfGnhZcRL73skA" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']/@conditionnalStyles.0/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-34MofPdEfGnhZcRL73skA" labelSize="11" showIcon="false">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelFormat</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+        </centerLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_-35awPPdEfGnhZcRL73skA" sourceNode="_-2lMIPPdEfGnhZcRL73skA" targetNode="_-3FicPPdEfGnhZcRL73skA">
+      <target xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.1"/>
+      <semanticElements xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-36B0PPdEfGnhZcRL73skA" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']/@conditionnalStyles.0/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-36B0fPdEfGnhZcRL73skA" labelSize="11" showIcon="false">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelFormat</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+        </centerLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_-36o4PPdEfGnhZcRL73skA" sourceNode="_-2nBUPPdEfGnhZcRL73skA" targetNode="_-3JM0PPdEfGnhZcRL73skA">
+      <target xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.2"/>
+      <semanticElements xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.2"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-37P8PPdEfGnhZcRL73skA" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']/@conditionnalStyles.0/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-37P8fPdEfGnhZcRL73skA" labelSize="11" showIcon="false">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelFormat</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+        </centerLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_-37P9PPdEfGnhZcRL73skA" sourceNode="_-3DGMPPdEfGnhZcRL73skA" targetNode="_-3LpEPPdEfGnhZcRL73skA">
+      <target xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.3"/>
+      <semanticElements xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.3"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-373APPdEfGnhZcRL73skA" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']/@conditionnalStyles.0/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-373AfPdEfGnhZcRL73skA" labelSize="11" showIcon="false">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelFormat</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+        </centerLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_-38eEPPdEfGnhZcRL73skA" sourceNode="_-3HXofPdEfGnhZcRL73skA" targetNode="_-3MQIvPdEfGnhZcRL73skA">
+      <target xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.4"/>
+      <semanticElements xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.4"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-39FIPPdEfGnhZcRL73skA" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']/@conditionnalStyles.0/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-39FIfPdEfGnhZcRL73skA" labelSize="11" showIcon="false">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelFormat</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+        </centerLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_-39FJPPdEfGnhZcRL73skA" sourceNode="_-3Ka8fPdEfGnhZcRL73skA" targetNode="_-3NeQfPdEfGnhZcRL73skA">
+      <target xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.5"/>
+      <semanticElements xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.5"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-39sMPPdEfGnhZcRL73skA" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']/@conditionnalStyles.0/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-39sMfPdEfGnhZcRL73skA" labelSize="11" showIcon="false">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelFormat</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+        </centerLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_-3-TQPPdEfGnhZcRL73skA" sourceNode="_-3OsYfPdEfGnhZcRL73skA" targetNode="_-2oPcfPdEfGnhZcRL73skA">
+      <target xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.6"/>
+      <semanticElements xmi:type="robochart:Connection" href="yoloblock3.rct#//@controllers.0/@connections.6"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-3-TQfPdEfGnhZcRL73skA" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']/@conditionnalStyles.0/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-3-TQvPdEfGnhZcRL73skA" labelSize="11" showIcon="false">
+          <customFeatures>labelSize</customFeatures>
+          <customFeatures>labelFormat</customFeatures>
+          <customFeatures>labelColor</customFeatures>
+        </centerLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_-rYBsPPdEfGnhZcRL73skA"/>
     <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer"/>
     <target xmi:type="robochart:RCPackage" href="yoloblock3.rct#/"/>
   </diagram:DSemanticDiagram>
